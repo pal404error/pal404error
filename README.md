@@ -127,11 +127,11 @@ Last Active: 2026-11-20
 
 <!-- BLOGS_START -->
 <table>
+<tr><td valign="top"><img src="https://loremflickr.com/1600/900/model?lock=31046" width="160" alt="Amazon Just Crashed the Party, and Silicon Valley is Panic-Sweating"></td><td valign="top"><b><a href="https://pal404blog.github.io/amazon-just-crashed-the-party-and-silicon-valley-is-panic-sweating">Amazon Just Crashed the Party, and Silicon Valley is Panic-Sweating</a></b><br><sub>2026-12-02</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/linux?lock=31934" width="160" alt="Nvidia's Worst Nightmare Is Written in Rust, and It's Glorious"></td><td valign="top"><b><a href="https://pal404blog.github.io/nvidia-s-worst-nightmare-is-written-in-rust-and-it-s-glorious">Nvidia's Worst Nightmare Is Written in Rust, and It's Glorious</a></b><br><sub>2026-11-30</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/model?lock=37303" width="160" alt="Silent Nerf Jobs Are Corporate Sabotage, Plain and Simple"></td><td valign="top"><b><a href="https://pal404blog.github.io/silent-nerf-jobs-are-corporate-sabotage-plain-and-simple">Silent Nerf Jobs Are Corporate Sabotage, Plain and Simple</a></b><br><sub>2026-11-29</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/web?lock=59382" width="160" alt="Your Favorite E-Commerce Sites Are Just Fancy Casinos for Hackers Now"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-favorite-e-commerce-sites-are-just-fancy-casinos-for-hackers-now">Your Favorite E-Commerce Sites Are Just Fancy Casinos for Hackers Now</a></b><br><sub>2026-11-28</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=69648" width="160" alt="Stop Hoarding Linux ISOs: AI Saved the Homelab from Terminal Boredom"></td><td valign="top"><b><a href="https://pal404blog.github.io/stop-hoarding-linux-isos-ai-saved-the-homelab-from-terminal-boredom">Stop Hoarding Linux ISOs: AI Saved the Homelab from Terminal Boredom</a></b><br><sub>2026-11-27</sub></td></tr>
-<tr><td valign="top"></td><td valign="top"><b><a href="https://pal404blog.github.io/oh-the-irony-1password-just">Oh, the Irony: 1Password Just</a></b><br><sub>2026-11-26</sub></td></tr>
 </table>
 <!-- BLOGS_END -->
 
