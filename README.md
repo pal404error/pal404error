@@ -127,11 +127,11 @@ Last Active: 2026-11-20
 
 <!-- BLOGS_START -->
 <table>
+<tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=81699" width="160" alt="Your AI Hardware Doesn't Work for You Anymore—It's Freelancing"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-ai-hardware-doesn-t-work-for-you-anymore-it-s-freelancing">Your AI Hardware Doesn't Work for You Anymore—It's Freelancing</a></b><br><sub>2026-12-05</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=51980" width="160" alt="Rex is Finally Here, and Silicon Valley is Shitting Bricks"></td><td valign="top"><b><a href="https://pal404blog.github.io/rex-is-finally-here-and-silicon-valley-is-shitting-bricks">Rex is Finally Here, and Silicon Valley is Shitting Bricks</a></b><br><sub>2026-12-04</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/crypto?lock=8931" width="160" alt="The NSA Wants You to Panic About Quantum, But Your Boss Still Won't Upgrade Excel"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-nsa-wants-you-to-panic-about-quantum-but-your-boss-still-won-t-upgrade-excel">The NSA Wants You to Panic About Quantum, But Your Boss Still Won't Upgrade Excel</a></b><br><sub>2026-12-03</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/model?lock=31046" width="160" alt="Amazon Just Crashed the Party, and Silicon Valley is Panic-Sweating"></td><td valign="top"><b><a href="https://pal404blog.github.io/amazon-just-crashed-the-party-and-silicon-valley-is-panic-sweating">Amazon Just Crashed the Party, and Silicon Valley is Panic-Sweating</a></b><br><sub>2026-12-02</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/linux?lock=31934" width="160" alt="Nvidia's Worst Nightmare Is Written in Rust, and It's Glorious"></td><td valign="top"><b><a href="https://pal404blog.github.io/nvidia-s-worst-nightmare-is-written-in-rust-and-it-s-glorious">Nvidia's Worst Nightmare Is Written in Rust, and It's Glorious</a></b><br><sub>2026-11-30</sub></td></tr>
-<tr><td valign="top"><img src="https://loremflickr.com/1600/900/model?lock=37303" width="160" alt="Silent Nerf Jobs Are Corporate Sabotage, Plain and Simple"></td><td valign="top"><b><a href="https://pal404blog.github.io/silent-nerf-jobs-are-corporate-sabotage-plain-and-simple">Silent Nerf Jobs Are Corporate Sabotage, Plain and Simple</a></b><br><sub>2026-11-29</sub></td></tr>
 </table>
 <!-- BLOGS_END -->
 
