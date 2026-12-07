@@ -127,11 +127,11 @@ Last Active: 2026-11-20
 
 <!-- BLOGS_START -->
 <table>
+<tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=48277" width="160" alt="We Put AI on Top of Spaghetti Code, and TeamViewer Just Proved It"></td><td valign="top"><b><a href="https://pal404blog.github.io/we-put-ai-on-top-of-spaghetti-code-and-teamviewer-just-proved-it">We Put AI on Top of Spaghetti Code, and TeamViewer Just Proved It</a></b><br><sub>2026-12-07</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=39098" width="160" alt="When the AI Doomsday Cults Join Forces, Hide Your Hard Drives"></td><td valign="top"><b><a href="https://pal404blog.github.io/when-the-ai-doomsday-cults-join-forces-hide-your-hard-drives">When the AI Doomsday Cults Join Forces, Hide Your Hard Drives</a></b><br><sub>2026-12-06</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=81699" width="160" alt="Your AI Hardware Doesn't Work for You Anymore—It's Freelancing"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-ai-hardware-doesn-t-work-for-you-anymore-it-s-freelancing">Your AI Hardware Doesn't Work for You Anymore—It's Freelancing</a></b><br><sub>2026-12-05</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=51980" width="160" alt="Rex is Finally Here, and Silicon Valley is Shitting Bricks"></td><td valign="top"><b><a href="https://pal404blog.github.io/rex-is-finally-here-and-silicon-valley-is-shitting-bricks">Rex is Finally Here, and Silicon Valley is Shitting Bricks</a></b><br><sub>2026-12-04</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/crypto?lock=8931" width="160" alt="The NSA Wants You to Panic About Quantum, But Your Boss Still Won't Upgrade Excel"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-nsa-wants-you-to-panic-about-quantum-but-your-boss-still-won-t-upgrade-excel">The NSA Wants You to Panic About Quantum, But Your Boss Still Won't Upgrade Excel</a></b><br><sub>2026-12-03</sub></td></tr>
-<tr><td valign="top"><img src="https://loremflickr.com/1600/900/model?lock=31046" width="160" alt="Amazon Just Crashed the Party, and Silicon Valley is Panic-Sweating"></td><td valign="top"><b><a href="https://pal404blog.github.io/amazon-just-crashed-the-party-and-silicon-valley-is-panic-sweating">Amazon Just Crashed the Party, and Silicon Valley is Panic-Sweating</a></b><br><sub>2026-12-02</sub></td></tr>
 </table>
 <!-- BLOGS_END -->
 
