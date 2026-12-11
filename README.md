@@ -127,11 +127,11 @@ Last Active: 2026-11-20
 
 <!-- BLOGS_START -->
 <table>
+<tr><td valign="top"><img src="https://loremflickr.com/1600/900/github?lock=98147" width="160" alt="GitHub Just Stole a Grand, and the Tech World Shrugged"></td><td valign="top"><b><a href="https://pal404blog.github.io/github-just-stole-a-grand-and-the-tech-world-shrugged">GitHub Just Stole a Grand, and the Tech World Shrugged</a></b><br><sub>2026-12-11</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/rust?lock=73834" width="160" alt="Rust’s Compiler Won’t Save You: Google's Anneal Proves It"></td><td valign="top"><b><a href="https://pal404blog.github.io/rust-s-compiler-won-t-save-you-google-s-anneal-proves-it">Rust’s Compiler Won’t Save You: Google's Anneal Proves It</a></b><br><sub>2026-12-09</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/security?lock=42203" width="160" alt="HashiCorp's CI Stumble: The Cobbler's Children Still Have No Shoes"></td><td valign="top"><b><a href="https://pal404blog.github.io/hashicorp-s-ci-stumble-the-cobbler-s-children-still-have-no-shoes">HashiCorp's CI Stumble: The Cobbler's Children Still Have No Shoes</a></b><br><sub>2026-12-08</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=48277" width="160" alt="We Put AI on Top of Spaghetti Code, and TeamViewer Just Proved It"></td><td valign="top"><b><a href="https://pal404blog.github.io/we-put-ai-on-top-of-spaghetti-code-and-teamviewer-just-proved-it">We Put AI on Top of Spaghetti Code, and TeamViewer Just Proved It</a></b><br><sub>2026-12-07</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=39098" width="160" alt="When the AI Doomsday Cults Join Forces, Hide Your Hard Drives"></td><td valign="top"><b><a href="https://pal404blog.github.io/when-the-ai-doomsday-cults-join-forces-hide-your-hard-drives">When the AI Doomsday Cults Join Forces, Hide Your Hard Drives</a></b><br><sub>2026-12-06</sub></td></tr>
-<tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=81699" width="160" alt="Your AI Hardware Doesn't Work for You Anymore—It's Freelancing"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-ai-hardware-doesn-t-work-for-you-anymore-it-s-freelancing">Your AI Hardware Doesn't Work for You Anymore—It's Freelancing</a></b><br><sub>2026-12-05</sub></td></tr>
 </table>
 <!-- BLOGS_END -->
 
