@@ -127,11 +127,11 @@ Last Active: 2026-11-20
 
 <!-- BLOGS_START -->
 <table>
+<tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=82892" width="160" alt="HDCP 2.x Just Got Obliterated by an AI Agent, and Honestly? Good Riddance"></td><td valign="top"><b><a href="https://pal404blog.github.io/hdcp-2-x-just-got-obliterated-by-an-ai-agent-and-honestly-good-riddance">HDCP 2.x Just Got Obliterated by an AI Agent, and Honestly? Good Riddance</a></b><br><sub>2026-12-14</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/security?lock=16916" width="160" alt="Your Smart Home Isn't Private, It’s Just Poorly Guarded"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-smart-home-isn-t-private-it-s-just-poorly-guarded">Your Smart Home Isn't Private, It’s Just Poorly Guarded</a></b><br><sub>2026-12-13</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/llm?lock=21458" width="160" alt="The Battle Over the TRACE Act: Open-Source LLMs, Dario Amodei, and the Future of AI Regulation"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-battle-over-the-trace-act-open-source-llms-dario-amodei-and-the-future-of-ai-regulation">The Battle Over the TRACE Act: Open-Source LLMs, Dario Amodei, and the Future of AI Regulation</a></b><br><sub>2026-12-12</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/github?lock=98147" width="160" alt="GitHub Just Stole a Grand, and the Tech World Shrugged"></td><td valign="top"><b><a href="https://pal404blog.github.io/github-just-stole-a-grand-and-the-tech-world-shrugged">GitHub Just Stole a Grand, and the Tech World Shrugged</a></b><br><sub>2026-12-11</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/rust?lock=73834" width="160" alt="Rust’s Compiler Won’t Save You: Google's Anneal Proves It"></td><td valign="top"><b><a href="https://pal404blog.github.io/rust-s-compiler-won-t-save-you-google-s-anneal-proves-it">Rust’s Compiler Won’t Save You: Google's Anneal Proves It</a></b><br><sub>2026-12-09</sub></td></tr>
-<tr><td valign="top"><img src="https://loremflickr.com/1600/900/security?lock=42203" width="160" alt="HashiCorp's CI Stumble: The Cobbler's Children Still Have No Shoes"></td><td valign="top"><b><a href="https://pal404blog.github.io/hashicorp-s-ci-stumble-the-cobbler-s-children-still-have-no-shoes">HashiCorp's CI Stumble: The Cobbler's Children Still Have No Shoes</a></b><br><sub>2026-12-08</sub></td></tr>
 </table>
 <!-- BLOGS_END -->
 
