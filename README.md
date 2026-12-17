@@ -127,11 +127,11 @@ Last Active: 2026-11-20
 
 <!-- BLOGS_START -->
 <table>
+<tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=21211" width="160" alt="Stop Crying About OpenAI Closing Up Shop and Just Build Opensky"></td><td valign="top"><b><a href="https://pal404blog.github.io/stop-crying-about-openai-closing-up-shop-and-just-build-opensky">Stop Crying About OpenAI Closing Up Shop and Just Build Opensky</a></b><br><sub>2026-12-17</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/open source?lock=49268" width="160" alt="The Congressional Battle Over Open-Source AI: Innovation vs. Safety"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-congressional-battle-over-open-source-ai-innovation-vs-safety">The Congressional Battle Over Open-Source AI: Innovation vs. Safety</a></b><br><sub>2026-12-16</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=19866" width="160" alt="Your Tech Debt Just Got a Margin Call, and AI Is the Repo Man"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-tech-debt-just-got-a-margin-call-and-ai-is-the-repo-man">Your Tech Debt Just Got a Margin Call, and AI Is the Repo Man</a></b><br><sub>2026-12-16</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/gpt?lock=66826" width="160" alt="GPT-6.3 Astra is Here, and Hollywood is Quietly Panic-Buying Generators"></td><td valign="top"><b><a href="https://pal404blog.github.io/gpt-6-3-astra-is-here-and-hollywood-is-quietly-panic-buying-generators">GPT-6.3 Astra is Here, and Hollywood is Quietly Panic-Buying Generators</a></b><br><sub>2026-12-15</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=82892" width="160" alt="HDCP 2.x Just Got Obliterated by an AI Agent, and Honestly? Good Riddance"></td><td valign="top"><b><a href="https://pal404blog.github.io/hdcp-2-x-just-got-obliterated-by-an-ai-agent-and-honestly-good-riddance">HDCP 2.x Just Got Obliterated by an AI Agent, and Honestly? Good Riddance</a></b><br><sub>2026-12-14</sub></td></tr>
-<tr><td valign="top"><img src="https://loremflickr.com/1600/900/security?lock=16916" width="160" alt="Your Smart Home Isn't Private, It’s Just Poorly Guarded"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-smart-home-isn-t-private-it-s-just-poorly-guarded">Your Smart Home Isn't Private, It’s Just Poorly Guarded</a></b><br><sub>2026-12-13</sub></td></tr>
 </table>
 <!-- BLOGS_END -->
 
