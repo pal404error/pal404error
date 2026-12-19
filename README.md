@@ -127,11 +127,11 @@ Last Active: 2026-11-20
 
 <!-- BLOGS_START -->
 <table>
+<tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=70811" width="160" alt="The Locked-Door Policy Won't Save Us From Frontier AI"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-locked-door-policy-won-t-save-us-from-frontier-ai">The Locked-Door Policy Won't Save Us From Frontier AI</a></b><br><sub>2026-12-19</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/web?lock=23836" width="160" alt="Good Riddance, Electron: Why Your RAM Can Finally Breathe Again"></td><td valign="top"><b><a href="https://pal404blog.github.io/good-riddance-electron-why-your-ram-can-finally-breathe-again">Good Riddance, Electron: Why Your RAM Can Finally Breathe Again</a></b><br><sub>2026-12-18</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=21211" width="160" alt="Stop Crying About OpenAI Closing Up Shop and Just Build Opensky"></td><td valign="top"><b><a href="https://pal404blog.github.io/stop-crying-about-openai-closing-up-shop-and-just-build-opensky">Stop Crying About OpenAI Closing Up Shop and Just Build Opensky</a></b><br><sub>2026-12-17</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/open source?lock=49268" width="160" alt="The Congressional Battle Over Open-Source AI: Innovation vs. Safety"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-congressional-battle-over-open-source-ai-innovation-vs-safety">The Congressional Battle Over Open-Source AI: Innovation vs. Safety</a></b><br><sub>2026-12-16</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=19866" width="160" alt="Your Tech Debt Just Got a Margin Call, and AI Is the Repo Man"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-tech-debt-just-got-a-margin-call-and-ai-is-the-repo-man">Your Tech Debt Just Got a Margin Call, and AI Is the Repo Man</a></b><br><sub>2026-12-16</sub></td></tr>
-<tr><td valign="top"><img src="https://loremflickr.com/1600/900/gpt?lock=66826" width="160" alt="GPT-6.3 Astra is Here, and Hollywood is Quietly Panic-Buying Generators"></td><td valign="top"><b><a href="https://pal404blog.github.io/gpt-6-3-astra-is-here-and-hollywood-is-quietly-panic-buying-generators">GPT-6.3 Astra is Here, and Hollywood is Quietly Panic-Buying Generators</a></b><br><sub>2026-12-15</sub></td></tr>
 </table>
 <!-- BLOGS_END -->
 
