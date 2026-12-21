@@ -127,11 +127,11 @@ Last Active: 2026-11-20
 
 <!-- BLOGS_START -->
 <table>
+<tr><td valign="top"><img src="https://loremflickr.com/1600/900/model?lock=25116" width="160" alt="Your AI Model Isn't Broken, It's Just Ignoring You"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-ai-model-isn-t-broken-it-s-just-ignoring-you">Your AI Model Isn't Broken, It's Just Ignoring You</a></b><br><sub>2026-12-21</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/code?lock=76255" width="160" alt="Meet Opus 5.5: The World's Most Expensive Paperweight for Biologists"></td><td valign="top"><b><a href="https://pal404blog.github.io/meet-opus-5-5-the-world-s-most-expensive-paperweight-for-biologists">Meet Opus 5.5: The World's Most Expensive Paperweight for Biologists</a></b><br><sub>2026-12-20</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=70811" width="160" alt="The Locked-Door Policy Won't Save Us From Frontier AI"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-locked-door-policy-won-t-save-us-from-frontier-ai">The Locked-Door Policy Won't Save Us From Frontier AI</a></b><br><sub>2026-12-19</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/web?lock=23836" width="160" alt="Good Riddance, Electron: Why Your RAM Can Finally Breathe Again"></td><td valign="top"><b><a href="https://pal404blog.github.io/good-riddance-electron-why-your-ram-can-finally-breathe-again">Good Riddance, Electron: Why Your RAM Can Finally Breathe Again</a></b><br><sub>2026-12-18</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=21211" width="160" alt="Stop Crying About OpenAI Closing Up Shop and Just Build Opensky"></td><td valign="top"><b><a href="https://pal404blog.github.io/stop-crying-about-openai-closing-up-shop-and-just-build-opensky">Stop Crying About OpenAI Closing Up Shop and Just Build Opensky</a></b><br><sub>2026-12-17</sub></td></tr>
-<tr><td valign="top"><img src="https://loremflickr.com/1600/900/open source?lock=49268" width="160" alt="The Congressional Battle Over Open-Source AI: Innovation vs. Safety"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-congressional-battle-over-open-source-ai-innovation-vs-safety">The Congressional Battle Over Open-Source AI: Innovation vs. Safety</a></b><br><sub>2026-12-16</sub></td></tr>
 </table>
 <!-- BLOGS_END -->
 
