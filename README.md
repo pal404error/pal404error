@@ -127,11 +127,11 @@ Last Active: 2026-11-20
 
 <!-- BLOGS_START -->
 <table>
+<tr><td valign="top"><img src="https://loremflickr.com/1600/900/crypto?lock=28358" width="160" alt="Your Legacy Math Is Dying and Your CTO Is Fast Asleep"></td><td valign="top"><b><a href="https://pal404blog.github.io/your-legacy-math-is-dying-and-your-cto-is-fast-asleep">Your Legacy Math Is Dying and Your CTO Is Fast Asleep</a></b><br><sub>2026-12-31</sub></td></tr>
 <tr><td valign="top"></td><td valign="top"><b><a href="https://pal404blog.github.io/hand-over-your-hard-drive-for-a-coding-test-absolutely-not">Hand Over Your Hard Drive for a Coding Test? Absolutely Not.</a></b><br><sub>2026-12-30</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/code?lock=77663" width="160" alt="Google Just Got Robbed, and Nobody Wants to Admit How Embarrassing It Is"></td><td valign="top"><b><a href="https://pal404blog.github.io/google-just-got-robbed-and-nobody-wants-to-admit-how-embarrassing-it-is">Google Just Got Robbed, and Nobody Wants to Admit How Embarrassing It Is</a></b><br><sub>2026-12-29</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=30158" width="160" alt="The Pentagon Just Bombed Cuba Based on AI Hallucinations and You're Still Using ChatGPT"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-pentagon-just-bombed-cuba-based-on-ai-hallucinations-and-you-re-still-using-chatgpt">The Pentagon Just Bombed Cuba Based on AI Hallucinations and You're Still Using ChatGPT</a></b><br><sub>2026-12-28</sub></td></tr>
 <tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=73847" width="160" alt="The Eleven-Month Lag: Why Your Next Laptop Is Smarter Than Your Cloud Provider"></td><td valign="top"><b><a href="https://pal404blog.github.io/the-eleven-month-lag-why-your-next-laptop-is-smarter-than-your-cloud-provider">The Eleven-Month Lag: Why Your Next Laptop Is Smarter Than Your Cloud Provider</a></b><br><sub>2026-12-27</sub></td></tr>
-<tr><td valign="top"><img src="https://loremflickr.com/1600/900/ai?lock=68681" width="160" alt="Why Every Overpaid Dev Needs to Embrace the Grug Brain"></td><td valign="top"><b><a href="https://pal404blog.github.io/why-every-overpaid-dev-needs-to-embrace-the-grug-brain">Why Every Overpaid Dev Needs to Embrace the Grug Brain</a></b><br><sub>2026-12-26</sub></td></tr>
 </table>
 <!-- BLOGS_END -->
 
